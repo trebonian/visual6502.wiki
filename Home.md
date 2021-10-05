@@ -1,4 +1,4 @@
-(This is an experimental recovery of the visual6502 wiki content from the Internet Archive's Wayback Machine.)
+(This is an experimental recovery of the visual6502 wiki content [from](https://web.archive.org/web/20210519010648/http://visual6502.org/wiki/index.php?title=Main_Page) the Internet Archive's Wayback Machine.)
 
 # Main Page
 Welcome to the visualchips wiki. Please see also [the visual6502.org site](http://visual6502.org/) which contains the backstory, [useful links](http://visual6502.org/links.html), [a FAQ](http://visual6502.org/faq.html), and a link to [the project blog](http://blog.visual6502.org/).
