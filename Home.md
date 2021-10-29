@@ -1,4 +1,4 @@
-(This is an experimental recovery of the visual6502 wiki content [from](https://web.archive.org/web/20210519010648/http://visual6502.org/wiki/index.php?title=Main_Page) the Internet Archive's Wayback Machine. It is a work in progress.)
+(This is an experimental, work in progress, recovery of the visual6502 wiki content from the Internet Archive's Wayback Machine. See [the archive copy](https://web.archive.org/web/20210519010648/http://visual6502.org/wiki/index.php?title=Main_Page) for preference.)
 
 # Main Page
 
