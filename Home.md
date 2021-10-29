@@ -1,4 +1,4 @@
-(This is an experimental recovery of the visual6502 wiki content [from](https://web.archive.org/web/20210519010648/http://visual6502.org/wiki/index.php?title=Main_Page) the Internet Archive's Wayback Machine.)
+(This is an experimental recovery of the visual6502 wiki content [from](https://web.archive.org/web/20210519010648/http://visual6502.org/wiki/index.php?title=Main_Page) the Internet Archive's Wayback Machine. It is a work in progress.)
 
 # Main Page
 
@@ -9,8 +9,7 @@ The [online help for our JavaScript simulator](/web/20210519010648/http://visual
 To navigate this wiki, please see
 
 *  the <a href="/web/20210519010648/http://visual6502.org/wiki/index.php?title=Special:AllPages" title="Special:AllPages">Full index</a>
-*  <a href="/web/20210519010648/http://visual6502.org/wiki/index.php?title=Special:RecentChanges" title="Special:RecentChanges">Recent changes</a>
-*  <a href="/web/20210519010648/http://visual6502.org/wiki/index.php?title=Special:PopularPages" title="Special:PopularPages">Popular pages</a>
+*  [[Popular pages]]
 
 #   Projects and status 
 Here's the state of play of the chips we're most actively working on. (See also the [wiki index](/web/20210519010648/http://visual6502.org/wiki/index.php?title=Special:AllPages) for exploration.)
