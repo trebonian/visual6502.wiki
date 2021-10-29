@@ -1,4 +1,4 @@
-(This is an experimental recovery of the visual6502 wiki content [from](https://web.archive.org/web/20210519010648/http://visual6502.org/wiki/index.php?title=Main_Page) the Internet Archive's Wayback Machine. It is a work in progress)
+(This is an experimental, work in progress, recovery of the visual6502 wiki content from the Internet Archive's Wayback Machine. See [the archive copy](https://web.archive.org/web/20210519010648/http://visual6502.org/wiki/index.php?title=Main_Page) for preference.)
 
 1. <a href="/web/20210115215047/http://visual6502.org/wiki/index.php?title=Chips_in_our_collection" title="Chips in our collection">Chips in our collection</a> ‎(986,759 views)
 1. <a href="/web/20210115215047/http://visual6502.org/wiki/index.php?title=Main_Page" title="Main Page">Main Page</a> ‎(700,074 views)
